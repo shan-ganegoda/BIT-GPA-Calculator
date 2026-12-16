@@ -2,12 +2,15 @@ import {Routes} from '@angular/router';
 import {MainwindowComponent} from './component/mainwindow/mainwindow.component';
 
 export const routes: Routes = [
-  {path: 'home', redirectTo: '/main/gpacalculator', pathMatch: 'full'},
-  {path: '', redirectTo: '/main/gpacalculator', pathMatch: 'full'},
+  // Old /main/... links still work.
+  {path: 'home', redirectTo: '', pathMatch: 'full'},
+  {path: 'main', redirectTo: '', pathMatch: 'full'},
+  {path: 'main/gpacalculator', redirectTo: '', pathMatch: 'full'},
+  {path: 'main/:page', redirectTo: ':page'},
   {
-    path: 'main', component: MainwindowComponent, children: [
+    path: '', component: MainwindowComponent, children: [
       {
-        path: 'gpacalculator', title: 'BIT GPA Calculator',
+        path: '', pathMatch: 'full', title: 'BIT GPA Calculator',
         loadComponent: () => import('./component/home/home.component').then(m => m.HomeComponent),
       },
       {
@@ -24,5 +27,5 @@ export const routes: Routes = [
       },
     ],
   },
-  {path: '**', redirectTo: '/main/gpacalculator'},
+  {path: '**', redirectTo: ''},
 ];
