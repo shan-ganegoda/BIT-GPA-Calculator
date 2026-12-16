@@ -6,6 +6,13 @@
       "**/.*",
       "**/node_modules/**"
     ],
+    "redirects": [
+      {
+        "regex": "^/.*$",
+        "destination": "https://codehelio.com/gpacalculator/",
+        "type": 301
+      }
+    ],
     "rewrites": [
       {
         "source": "**",
