@@ -1,5 +1,6 @@
 import {RouterOutlet} from '@angular/router';
-import { Component } from '@angular/core';
+import { Component, inject } from '@angular/core';
+import { SeoService } from './seo.service';
 
 @Component({
   imports: [RouterOutlet],
@@ -8,5 +9,7 @@ import { Component } from '@angular/core';
   styleUrl: './app.component.css'
 })
 export class AppComponent {
-
+  constructor() {
+    inject(SeoService).start();
+  }
 }

@@ -314,6 +314,77 @@ mat-card.level {
   text-align: center;
 }
 
+/* ---------- Guide (how the GPA works) ---------- */
+
+.guide {
+  max-width: 900px;
+  margin: 40px auto 0;
+  padding: 24px 28px;
+  background: var(--card);
+  border: 1px solid var(--line);
+  border-radius: 16px;
+  line-height: 1.6;
+}
+
+.guide h2 {
+  margin: 0 0 8px;
+  font-size: 1.35rem;
+}
+
+.guide h3 {
+  margin: 24px 0 8px;
+  font-size: 1.05rem;
+}
+
+.guide p,
+.guide ul {
+  margin: 0 0 8px;
+}
+
+.guide ul {
+  padding-left: 1.2rem;
+}
+
+.points {
+  border-collapse: collapse;
+  min-width: 280px;
+}
+
+.points caption {
+  caption-side: bottom;
+  padding-top: 6px;
+  font-size: .8rem;
+  color: var(--muted);
+  text-align: left;
+}
+
+.points th,
+.points td {
+  padding: 4px 16px 4px 0;
+  border-bottom: 1px solid var(--line);
+  text-align: left;
+}
+
+.points td:nth-child(2) {
+  padding-right: 40px;
+}
+
+.faq dt {
+  margin-top: 12px;
+  font-weight: 600;
+}
+
+.faq dd {
+  margin: 2px 0 0;
+  color: var(--muted);
+}
+
+@media (max-width: 600px) {
+  .guide {
+    padding: 20px 16px;
+  }
+}
+
 footer {
   background: #000;
   color: #fff;
